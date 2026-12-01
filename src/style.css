@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(238 234 234);
+  color: #222;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+table {
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th,
+td {
+  border: 1px solid #999;
+  padding: 4px 12px;
+}
+
+th {
+  background: #eee;
+}
